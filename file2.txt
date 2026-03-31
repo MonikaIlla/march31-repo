@@ -1,0 +1,3 @@
+This is file2.
+Practicing version control system.
+Git is easy when practiced daily.
