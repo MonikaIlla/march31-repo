@@ -1,3 +1,4 @@
 This is file1.
 I am learning Git basics.
 Git helps in tracking changes.
+Now I am practicing commits.
